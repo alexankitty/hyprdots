@@ -37,7 +37,6 @@ format = "%m/%d |  %H:%M"
 icon-type = "spinning-disc"
 
 [modules.notifications]
-popup-duration = 4294967295
 popup-layer = "top"
 popup-urgency-bar = "critical"
 
