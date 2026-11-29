@@ -9,7 +9,7 @@ button-label-weight = "bold"
 dropdown-freeze-label = false
 
 [styling]
-matugen-scheme = "fidelity"
+matugen-scheme = "content"
 matugen-source-color = 0
 wallust-palette = "ansidark"
 wallust-backend = "full"
@@ -37,6 +37,8 @@ format = "%m/%d |  %H:%M"
 icon-type = "spinning-disc"
 
 [modules.notifications]
+popup-duration = 4294967295
+popup-layer = "top"
 popup-urgency-bar = "critical"
 
 [wallpaper]
@@ -45,6 +47,6 @@ transition-type = "fade"
 cycling-same-image = true
 
 [[wallpaper.monitors]]
-name = "*"
+name = "DP-2"
 fit-mode = "fill"
-wallpaper = "/home/alexandra/Pictures/Kl38QP.jpg"
+wallpaper = "/home/alexandra/Pictures/Wallpaper/Kl38QP.jpg"

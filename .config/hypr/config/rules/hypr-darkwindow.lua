@@ -4,13 +4,14 @@ local chromakeyDisabledClasses = {
     "kitty", "waterfox", "dev.zed.Zed", "discord", "com.gabm.satty",
     "strwinclt.exe", "steam_app.*", "dev.twilitrealm.dusk", "Horizon-client",
     "dolphin-emu", "mpv", "Ares", "shadps4", "gamescope",
-    "org.azahar_emu.Azahar", "blender", "client.exe", "nexon_client.exe",
+    "org.azahar_emu.Azahar", "blender", "client.exe", "nexon_client.exe", "miku"
 }
 
 -- Classes that always get chromakey, even if a toolkit is detected.
 -- Same syntax: ".*" at the end means prefix match, otherwise exact.
 local chromakeyAllowedClasses = {
-    "FFPWA-.*", -- example placeholder, replace with your own
+    "FFPWA-.*",
+    "Prospect Mail"
 }
 
 -- Toolkits that always get chromakey, even though a toolkit is detected.
@@ -18,7 +19,7 @@ local chromakeyAllowedClasses = {
 -- "gtk4" matches all GTK4 apps, adwaita ones included.
 -- An optional "toolkit_" prefix is accepted and ignored.
 local chromakeyAllowedToolkits = {
-    "gtk4-adwaita",
+
 }
 
 -- Builds a matcher function from a list of exact / "prefix.*" entries
@@ -68,20 +69,6 @@ if hl.plugin.darkwindow ~= nil then
         amount = 0,
         targetOpacity = 0.7,
     }
-
-    hl.layer_rule({
-        name = "chroma-key notification",
-        match = { namespace = "wayle-notification-popup" },
-        ["darkwindow:shade"] = hl.plugin.darkwindow.build_rule_effect({
-            shader = "chromakey",
-            args = {
-                bkg = { 0.1, 0.1, 0.1 },
-                similarity = 0.1,
-                amount = 0,
-                targetOpacity = 0.7,
-            },
-        }),
-    })
 
     hl.on("window.open", function(w)
         if not w then return end

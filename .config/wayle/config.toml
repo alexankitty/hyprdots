@@ -65,7 +65,6 @@ urgent-show = true
 urgent-mode = "application"
 
 [modules.weather]
-location = "Ogden"
 units = "imperial"
 
 [modules.systray]
