@@ -1,11 +1,15 @@
 // Custom Wayle styles. Anything here overrides the built-in styling.
 // Use @import "name" to bring in _name.scss from this folder.
-// ~/.config/wayle/styles/index.scss
 $alpha: 60%;
 
 :root {
-    --bg-base:     color-mix(in srgb, var(--palette-bg)       #{$alpha}, transparent);
-    --bg-surface:  color-mix(in srgb, var(--palette-surface)  #{$alpha}, transparent);
+    --bg-base:     color-mix(in srgb, var(--palette-bg) #{$alpha}, transparent);
+    --bg-surface:  color-mix(in srgb, var(--palette-surface) #{$alpha}, transparent);
     --bg-elevated: color-mix(in srgb, var(--palette-elevated) #{$alpha}, transparent);
-    --bg-hover:    color-mix(in srgb, color-mix(in srgb, var(--palette-elevated) 88%, var(--palette-fg)) #{$alpha},transparent);
+    --bg-overlay: color-mix(in srgb,
+        color-mix(in srgb, var(--palette-elevated) 92%, var(--palette-fg)) #{$alpha}, transparent);
+    --bg-hover: color-mix(in srgb,
+        color-mix(in srgb, var(--palette-elevated) 88%, var(--palette-fg)) #{$alpha}, transparent);
+    --bg-active: color-mix(in srgb,
+        color-mix(in srgb, var(--palette-elevated) 82%, var(--palette-fg)) #{$alpha}, transparent);
 }
